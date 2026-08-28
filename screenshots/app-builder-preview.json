@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "DD Jarvis",
+      "hasCanvas": false,
+      "bodyTextLen": 1160,
+      "bodyTextHash": "d423a81db6e28d22e5a5b4d73d01cbe9b6cdc459faacbf28dc9eab0126fe6bdd",
+      "bodyTextPrefix": "GROK VOICE · DD Jarvis --:--:-- HOLD Link dark Command Queues Sc",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "DD Jarvis",
+      "hasCanvas": false,
+      "bodyTextLen": 1086,
+      "bodyTextHash": "09aaedc7eed650c354dfe689da2aff15ee23477dbd904438cd5ab8008cd0efdd",
+      "bodyTextPrefix": "GROK VOICE · DD Jarvis --:--:-- HOLD Dock marshal · Permission c",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

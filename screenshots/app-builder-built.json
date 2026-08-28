@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "DD Jarvis",
+      "hasCanvas": false,
+      "bodyTextLen": 1163,
+      "bodyTextHash": "e4e795bd90bd93113e391f08a03b48aae42e4990348ffcdd3f22a3594e036bf9",
+      "bodyTextPrefix": "GROK VOICE · DD Jarvis 06:15:11 AM HOLD Link dark Command Queues",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "DD Jarvis",
+      "hasCanvas": false,
+      "bodyTextLen": 1089,
+      "bodyTextHash": "ffc07728082b3c85f8996dfee80ea7d1eec5512f4e7589b271bd8b8fa9613ffa",
+      "bodyTextPrefix": "GROK VOICE · DD Jarvis 06:15:12 AM HOLD Dock marshal · Permissio",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text replaced (similar length, page start changed)",
+    "mobile: body text replaced (similar length, page start changed)"
+  ]
+}
